@@ -1,0 +1,10 @@
+{
+  "teacher": 19,
+  "student_a": 20,
+  "student_b": 21,
+  "course": 7,
+  "enrolled": true,
+  "assignment": 7,
+  "submission": 7,
+  "ai_conversation": 7
+}
